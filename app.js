@@ -112,11 +112,15 @@
     Pip.updateBrightness();
   }
 
-  // Unhooks the game. Called by the OS when the mode dial is turned, and by
-  // the frame timer when the power button is pressed or the Pip-Boy goes to
-  // sleep (the Mk V OS doesn't unhook games when the screen goes off). Safe
-  // to run more than once.
+  // The power button watch (see onPower)
+  let powerWatch;
+
+  // Unhooks the game. Called by the OS when the mode dial is turned, by
+  // onPower() just before the power button restarts the Pip-Boy, and by the
+  // screen timer if the Pip-Boy goes to sleep. Safe to run more than once.
   function unhook() {
+    if (powerWatch) clearWatch(powerWatch);
+    powerWatch = undefined;
     if (frameInterval) clearInterval(frameInterval);
     frameInterval = undefined;
     pending = undefined;
@@ -133,11 +137,24 @@
   }
   Pip.remove = unhook;
 
+  // One press of the power button restarts the Pip-Boy, the same as the
+  // official apps. The game is unhooked first so the settings it changed
+  // (sleep timeout, brightness) are put back before the restart.
+  function onPower() {
+    unhook();
+    E.reboot();
+  }
+  powerWatch = setWatch(onPower, BTN_POWER, {
+    debounce: 50,
+    edge: 'rising',
+    repeat: true,
+  });
+
   // One frame every 33ms (~30fps): switches scenes, runs the scene, and
   // shows the screen when it changed.
   function frame() {
     'ram';
-    if (Pip.sleeping || (global.BTN_POWER && BTN_POWER.read())) return unhook();
+    if (Pip.sleeping) return unhook();
     if (pending) loadScene();
     if (R.scene && R.scene.tick) R.scene.tick();
     if (R && R.dirty) {

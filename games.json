@@ -45,7 +45,7 @@
     "id": "battlepip",
     "name": "Battle-Pip",
     "author": "@Theeohn",
-    "version": "1.0.0",
+    "version": "1.0.2",
     "description": "Place your airships, and blow up the enemies with the fog of war hiding them from you!",
     "icon": "battlepip/assets/battlepip.png",
     "previews": [],
@@ -104,7 +104,7 @@
     "id": "fanorona",
     "name": "Fanorona",
     "author": "@Theeohn",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "An abstract strategy board game for 2 players, similar to checkers. Originates from Madagascar.",
     "icon": "fanorona/assets/fanorona.png",
     "previews": [],
@@ -169,25 +169,6 @@
     "storageOptional": []
   },
   {
-    "id": "thegoat",
-    "name": "G.O.A.T.",
-    "author": "@Theeohn",
-    "version": "1.0.0",
-    "description": "A text-based recreation of the Vault 101 Generalized Occupational Aptitude Test (G.O.A.T.) from Fallout 3. This holotape recreates all 10 original test questions and answers. Your answers are tallied by skill, and at the end of the test you're assigned a Vault job.",
-    "icon": "thegoat/assets/thegoat.png",
-    "previews": [],
-    "tags": "game",
-    "type": "app",
-    "readme": "thegoat/README.md",
-    "storage": [
-      {
-        "name": "USER/thegoat.js",
-        "url": "thegoat/app.min.js"
-      }
-    ],
-    "storageOptional": []
-  },
-  {
     "id": "gameexample",
     "name": "Game Example",
     "author": "@CodyTolene",
@@ -204,29 +185,6 @@
       {
         "name": "USER/gameexample.js",
         "url": "gameexample/app.min.js"
-      }
-    ],
-    "storageOptional": []
-  },
-  {
-    "id": "magic8ball",
-    "name": "Magic 8 Ball+",
-    "author": "@Theeohn",
-    "version": "1.0.0",
-    "description": "A classic and an updated Magic 8 Ball, all 20 original and plenty of new responses. Plus a few rare responses if you keep asking! Spin or press a wheel to get a new answer!",
-    "icon": "magic8ball/assets/magic8ball.png",
-    "previews": [],
-    "tags": "game,fun",
-    "type": "app",
-    "readme": "magic8ball/README.md",
-    "storage": [
-      {
-        "name": "USER/magic8ball.js",
-        "url": "magic8ball/app.min.js"
-      },
-      {
-        "name": "USER/MAGIC_8_BALL/title.bin",
-        "url": "magic8ball/assets/title.bin"
       }
     ],
     "storageOptional": []
@@ -476,7 +434,7 @@
     "id": "poker",
     "name": "Poker",
     "author": "@Theeohn",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "A single-player poker game against a dealer CPU. 5 and 7 card draw game modes with a betting system in place.",
     "icon": "poker/assets/poker.png",
     "previews": [],
@@ -524,11 +482,11 @@
     "id": "radroachraces",
     "name": "Radroach Races",
     "author": "@Theeohn @CodyTolene",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "A version of the internet famous Horse Race Tests game now for your Pip-boy. Start the game up, choose a map, 5 seconds to place your bets and they're off! Using logic similar to the DVD bouncing logo to race to the mutfruit at the end, who will win? 5 Roaches, 20 separate tracks. Endless hours of fun watching, betting, and forming your own headcanons! Art by @The Nuka Lounge",
     "icon": "radroachraces/assets/radroachraces.png",
     "previews": [],
-    "tags": "game,fun",
+    "tags": "game",
     "type": "app",
     "readme": "radroachraces/README.md",
     "storage": [
@@ -595,7 +553,7 @@
     "id": "solitaire",
     "name": "Solitaire",
     "author": "@Theeohn",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "One of the most famous single-player card games, now playable on the Pip-Boy!",
     "icon": "solitaire/assets/solitaire.png",
     "previews": [],

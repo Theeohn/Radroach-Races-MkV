@@ -100,7 +100,9 @@
    * @returns {void} Nothing
    */
   function loadTrack() {
-    let MAP_DATA = eval(require('fs').readFileSync(R.path + 'maps.min.js'));
+    eval(require('fs').readFileSync(R.path + 'maps.min.js'));
+    let MAP_DATA = R.mapData;
+    delete R.mapData;
 
     currentMapId = params && params.mapId > 0 ? params.mapId - 1 : rnd(20);
 

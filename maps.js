@@ -15,8 +15,11 @@
 //
 // Arena border: 14,26 to 385,258.
 
+// The file sets Pip.RR.mapData (race.js reads it, then deletes it), so a
+// minifier can't drop it as unused.
+
 // prettier-ignore
-[
+Pip.RR.mapData = [
   // Map 1
   348, 181, 19, 63,  0,
 
@@ -137,4 +140,4 @@
   82, 131, 310, 131,
   310, 131, 310, 197,
   310, 197, 223, 197,
-]
+];

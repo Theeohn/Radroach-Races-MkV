@@ -32,7 +32,8 @@ betting, and forming your own headcanons! Art by @The Nuka Lounge
 | Either wheel (press)   | Title: starts the race on the selected map.           |
 | Left wheel (press)     | After a race: back to the title screen to race again. |
 | Top-right torch button | Cycles screen brightness.                             |
-| Power button / dial    | Leaves the game.                                      |
+| Power button           | Restarts the Pip-Boy.                                 |
+| Mode dial              | Leaves the game.                                      |
 
 ### Notes
 
@@ -42,9 +43,10 @@ betting, and forming your own headcanons! Art by @The Nuka Lounge
 - The Pip-Boy won't go to sleep on its own while the game is running. Your sleep
   setting is put back when you leave.
 
-### License(s)
+### License
 
-This game is licensed under the MIT License. See
-[MIT](https://opensource.org/license/mit/) for more information.
+Copyright (C) 2026 Theeohn Megistus
+
+This game is licensed under the MIT License. See the [LICENSE](LICENSE) file.
 
 `SPDX-License-Identifier: MIT`
